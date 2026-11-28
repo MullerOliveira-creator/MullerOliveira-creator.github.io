@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hora do Show</title>
+<link rel="icon" href="/paredao/marca.webp">
+<style>
+  :root{--neon:#b06bff;--bg:#0c0a24}
+  *{box-sizing:border-box;margin:0}
+  html,body{height:100%}
+  body{background:radial-gradient(120% 80% at 50% 30%,#1c1450 0%,var(--bg) 60%,#05040f 100%);color:#fff;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;overflow:hidden}
+  main{display:flex;flex-direction:column;align-items:center;gap:28px;padding:24px;text-align:center}
+  .logo{width:min(150px,36vw);filter:drop-shadow(0 0 18px color-mix(in srgb,var(--neon) 60%,transparent))}
+  .hs{position:relative;padding:18px 42px}
+  .hs h1{font-size:clamp(40px,9vw,88px);font-weight:900;font-style:italic;letter-spacing:-.02em;line-height:1;
+    color:var(--neon);-webkit-text-stroke:1.5px color-mix(in srgb,var(--neon) 35%,#fff);animation:glow 4.5s ease-in-out infinite}
+  .hs:before{content:"";position:absolute;inset:-6px -14px;border:2px solid #fff;border-radius:50%;
+    transform:rotate(-6deg);opacity:.5;animation:ring 2.25s ease-in-out infinite}
+  @keyframes glow{0%,100%{text-shadow:0 0 2px #fff,0 0 6px color-mix(in srgb,var(--neon) 40%,transparent)}
+    50%{text-shadow:0 0 4px #fff,0 0 18px var(--neon),0 0 42px var(--neon)}}
+  @keyframes ring{0%,100%{opacity:.4}50%{opacity:1;box-shadow:0 0 16px var(--neon)}}
+  p{opacity:.7;font-size:15px}
+  nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+  a.card{display:flex;align-items:center;gap:14px;padding:16px 26px;border-radius:999px;text-decoration:none;color:#fff;
+    font-weight:800;font-style:italic;font-size:20px;background:rgba(255,255,255,.06);backdrop-filter:blur(10px);
+    box-shadow:inset 0 0 0 2px var(--neon),0 0 22px color-mix(in srgb,var(--neon) 45%,transparent);transition:transform .25s,box-shadow .25s}
+  a.card:hover{transform:translateY(-3px) scale(1.03);box-shadow:inset 0 0 0 2px #fff,0 0 34px var(--neon)}
+  a.card img{width:34px;height:34px;object-fit:contain}
+  @media (prefers-reduced-motion:reduce){.hs h1,.hs:before{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/paredao/marca.webp" alt="Paredão">
+  <div class="hs"><h1>HORA DO SHOW!</h1></div>
+  <p>Escolha o que vai rodar hoje</p>
+  <nav>
+    <a class="card" href="/paredao/"><img src="/paredao/marca.webp" alt="">Paredão Player</a>
+  </nav>
+</main>
+</body>
+</html>
